@@ -1,0 +1,17 @@
+h1::after{
+    content: 'text';
+    color: blue;
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    width: 200px;
+    height: 200px;
+}
+/* :hover bos ozgar :active bos rang ::after ohiri infa  ::before birinch iinfa */
